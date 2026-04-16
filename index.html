@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://unpkg.com/boxicons@2.1.4/dist/boxicons.js"></script>
+
+</head>
+
+<body>
+    <a href="next.html"></a>
+    <header>
+        <nav class="h-[80px] ">
+            <ul class="flex justify-evenly items-center">
+                <li class="text-gray-500 text-[16px] items-center "><a href="#">О нас</a></li>
+                <li class="text-gray-500 text-[16px] items-center "><a href="next.html">Спецпредложения</a></li>
+                <li class="text-gray-500 text-[16px] items-center "><a href="#">Консультации</a></li>
+                <li class="text-gray-500 text-[24px] items-center "><a href="#">abenland.</a></li>
+                <li class="text-gray-500 text-[16px] items-center "><a href="#">Разработки</a></li>
+                <li class="text-gray-500 text-[16px] items-center "><a href="#">Контакты</a></li>
+                <li class="flex">
+                    <img class="" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACQAAAAkCAYAAADhAJiYAAADPElEQVR4AeyXWchOQRjH35C4ULIkJNmzZiu3yhaikK0syQ3KDUUpuxLu3OCK7LKU7EvuRHFnzZIkyw3uRNbfX2e+75wzz8w7vN9b1Pf1/M4z88wzM88358wz87ao/GN/zQFVeyH/9QoN4b9bCOthUyLyXYDvYEiSlBWaz0hP4R4chC2wMRH5HsL3PjyBORCVWEBd6XkNjkJfqFX6McAJuAJdwJRYQApkvNmrNuNEuu8HU0IBaWnHmj2axjiZYWaAJ6GAtnuef2f4RrddsASeQ1625SuubAWk3dTbOdSoL9F/DRyAVZCXQVS6Q0GsgAYWPMKV9zStgwnQEbqBXsVm9CeQ9NAjo3Om82p4vqKyFZDVUb55zlDRrtGrvU75A7yFy6Acpf/+BmVNeButrb8XXZakFWpX7lWqa/lnYfsIfWAeKN9oZeZS1ut+idYOvYkeA0qOrdBlaV82WCvUpuyUq7+jvBwkw3jogz2GVkbegD4OO0GZ+Sdamf0LOiRekFZALUO9se+Gz9ALFIC1dbV6yuQ98XkBJyEkCrrQZgVk2Vync1lhNFoTo0yZjXUUSG7pEcCbyzMEOjqzXpnKKTvR+cQC8t6GFdAPzRigdWaP+WQuFefz1RkM7c3vGYxOeZO+C9Uf6lEF5zMy4ve93GYF5H1ouU5TsvIdtHYXypTDWO+CZIQeAdwqNjRbATU0GoVl2NrCK9BOOoIui5KgkuNrGnRtWYoOic66QpsVUOydd6L3PpDo0raWwnSQ1pk1LSvrIJXveeqxRKsUgkujWAEpAzd6+CUlu9OYlWW1CkoFSoZKkgpAR8hM2h/BAIhJUkBvYiNkbZrwMWWtyjh0B9DkK9G6ZSpgrRDVqCj4goO1Qpqo4BSo6Bq6gzYdrjr51U+ZXGcY5iTRKhYcrYDkpG+g4FiHii79+g4LQ1sByWG1HnWmfGH7PV0ooLO06s6DqtSDUwx6ATwJBSRH7Sa3xVVvKvYw0GIwJRaQrqFKhFPp+QxqFX0vkxhkBWhslC+xgJz3RQq6rg5FLwLdg3Q7TEG+Wmn9cOhP36sQlZSA3AD6OaxjYSsGHQ0pyFfn2gP6JMmfBJQ0YK1OzQFVW8FfAAAA///NL5VNAAAABklEQVQDAA73kkmqQWikAAAAAElFTkSuQmCC"/>
+                    <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACQAAAAkCAYAAADhAJiYAAADBUlEQVR4AeyY2etNURTHDzIVUqZkKqUMRSElivIPiBdERF7MPCBkLDJExgdFPMibUvKghETK8OJBKZnHIlKGEJ9v3XPss357n7PPda9+D79f38/d66y19j7rnmHfvX/tk1b211ZQ2Q2p9wpNZuCjcAeewpcasm9jH4GJUFlVCurC6KvgCVyHJTAOBkPXGrLHYy+Fm/AIlkFniFJsQQsZ7TkcgCEQq6EkHoZnMAdKFVPQbkY5Ab2hXvWl4xnYBIUqKqgdPU/BWmiUdjDQQQiqqKBD9JoPVfSV5Gs19Azdxf4FrlZwsBW8ChW0mmw9jDRR0jOygMz+MLXGJFo94L4vtYXYXGghX0E9ydoGsXpM4gQ4DZ/ASlOC9el4Fx+dICdfQWvI6A6xWkziWwhJz6IvNhCn+tL8lS2oI6GVEKsXJF4Gqw44xoJu3yjakPTlczFb0DSiPSBW9zyJw/DpNuqBvoK9HULSPDXaDdqCZrjBCPubJ2c5vkEQq+luoi1Il9mNl9m/PQl9PL4il16ILG4L6pdF6jdCD3FoxNxPkS2oV6hXwO+7QoHUoFs/yFnQFlR2gof01BVImc2x1SwcaVytlim4gtIbmQVtQe+ySOOM4SVD5eYwW9Drks5lV9DXvaygl24nW5B+EN24tXULrK/ouBvBAVCkG27QFnTRDXpszS9X8adsxraSL437ZnGbf8F12IK0NH3jJhhbS9Up+FJGYlvJl8Zzc4xN5Fir0Fu0mWxBP4hoyUnzX7Sfs+TWS7Yg4skxPj5Ds/WeExyHnHwFfSRjHjRTelu16G+xVvIVpELO86ElLE1TpLX1Jd/IoYKUqz3YySRJZDcSrRS1hPWOWVSQLusieunbyMb8J/2kt5YmG2iDKioo7aR5RVtnbZNTX9X2AR20tNEWGzOsmILUWzP4CIx18AFi9YpEbavH0N6HUsUWpIG059qDoWWn3hDtaLVMxZWT/gGxE89MUK6mEc1vHJarSkHpaNrqnOVgPewFq304NsI5+A6VVE9BlU5QNbnVFfQHAAD//xA7TQwAAAAGSURBVAMA6qtxSeOpyTAAAAAASUVORK5CYII="/>
+                    <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACQAAAAkCAYAAADhAJiYAAACjklEQVR4AeyWOWhVQRSG4wYiKtqIhVhoZaGNjQtWgp2CjdiJuCKCKLiCW6EiglgoIoKFilooKqKggoILooWlWigISiCkSJosJGT5/pd3J/eed+bNfSlCihv+f+bMf868nHvmztyZ3jbF/qqEUgtSVaiqUKoCKX/1DrVaob9MGDE8wthiLUIftLEa70H3sAyxAyomz61oAXbJFgTPuHEaczbM4zeDbuhhhSei7YOLoEVvXrAJfcg767aS3Fy3s64T4zz0MMMRlcgBR/+P9h4G2IQeB0/ROFQc1kYfa2255gJhc6HFUYQBGGATeoFnEFqsR9gA82jPD5rYy/HthBafER7BAmxCXXgfQA9nPTGhTcN/H9plVFV2ozfAJqSAyzTaBXQFbGRkq4TUFAfxroEWlxB+wQZ4Cf0k6iH0oGT11J4v0zK/Ermaibn+B/ZF6MJLSIEnaArbkbGg8+ecDOhVEbltNY2W4zX9TJhHP4MtUEtG14hYQv8IPQ49nEE8CedBD+sQb8P50OINwh8YRSwhTbhB8wV6UMk/eY6Etgn/ShhFs4S0JLuYOQQ9LPXEhKYTXw+yKhbXLCHN0QvunSHyxajTV6f4t0iAlvIlvsWwAamENOEezSlYFk8J1IuvDXAL28MSxCdwFiygTEKaoHPjiowSHK7HqN+PfQ160Mt/3TrKJqR5x2h2wOiWxefhMOId6GEvot5TujG0kpBm3KXRUnylj0Gbwfr0j59bsT4uHLatJqTf+E6jU1ifkmfY+gRkd6Mexm+hhXbqdsSbUBc7uoB3WOEhJpIQ82vQD+m2pwvZQhR9MnTFeIXtQae07kRzcCo24zbGAWUSCsGTYVQJpapcVaiqUKoCKf+Ue4dGAQAA//8r/lj4AAAABklEQVQDAE0EZEnWhBTFAAAAAElFTkSuQmCC"/>
+                </li>
+            </ul>
+
+        </nav>
+        <div class="flex">
+            <div class="m-10 mt-0 flex-1" style="background: url(5e9cd1d56cea20c2fac6e0ccc0951b16101d41fa.jpg) no-repeat center/cover;"">
+            
+        <h1 class="text-[48px] text-gray-500 ml-10 pt-16">Мастерская градостроителей</h1>
+        <p class="text-[28px] text-gray-500 ml-10">Разрабатываем планы, <br> консультируем, оцениваем</p>
+            <button class="py-4 px-9 bg-slate-500 mt-28 mb-14 ml-10">Связаться с нами</button>
+        </div>
+        <div class="flex mr-10 gap-5 flex-col items-center">
+            <img class="w-[300px] h-[160px]" src="3f5e597025d3e2561fb5d4ca6d685c33361888f7.jpg" alt="">
+            <p class="text-gray-500 text-[24px]">Объект № 33. Москва</p>
+            <img class="w-[300px] h-[160px] src="021ef1bac04ae6817fac0416caaf4d86b7984379.jpg" alt="">
+            <p class="text-gray-500 text-[24px]">Объект № 47. Пермь</p>
+        </div>
+        </div>
+        
+  <div class="flex justify-center gap-5 ">
+     <div>
+        <p>Основные услуги</p>
+        <img class="w-[630px] h-[450px]" src="0f812281e5c98e632ac0e2f31865ef8e669a450f.jpg" alt="">
+        <p class="text-[24px] text-gray-500">Комплектация объектов</p>
+        <p class="text-gray-500 text-[16px] ">Каждый из нас понимает очевидную вещь: реализация намеченных плановых<br>
+             заданий играет определяющее значение для направлений прогрессивного <br>
+              развития. В своём стремлении улучшить пользовательский опыт мы упускаем,<br>
+               что сторонники тоталитаризма в науке, инициированные исключительно <br>
+                синтетически, рассмотрены исключительно в разрезе маркетинговых <br>
+                 и финансовых предпосылок. </p>
+       </div>
+       <div class="flex mr-10 gap-5 flex-col items-center">
+        <div class="shadow" > 
+            <img class="w-[630px] h-[209px]" src="99d7c975260bb7cff80e76fa71763a5d7a08fc70.jpg" alt="">
+             <p class="text-[16px] text-gray-500">3D обмеры</p>
+        </div>
+          <div class="shadow"> 
+            <img class="w-[630px] h-[209px]" src="ad7ba2e0e452e1f360a67861291fff7590962963.jpg" alt="">
+             <p class="text-[16px] text-gray-500">Архитектурное проектирование</p>
+        </div>
+          <div class="shadow mb-[80px]" > 
+            <img class="w-[630px] h-[209px]" src="2c72366e8821fcf6a80ac73777912afea9597aa4.jpg" alt="">
+             <p class="text-[16px] text-gray-500">Инженерные проекты</p>
+        </div>
+       </div>
+  </div>
+        
+    </header>
+    <main class="bg-[#7C879D] mt-[50px]">
+        <div class="max-w-6xl mx-auto text-white mt-12">
+    <h1 class="text-4xl mb-10 mt-[50px]">Блог</h1>
+
+    <div class="flex flex-wrap -mx-4">
+      
+      <div class="w-full md:w-2/3 px-4">
+        <div class="flex flex-wrap -mx-4">
+          <div class="w-1/2 px-4 mb-10">
+            <img src="65a53619c372a253057e767f0ca7141b853fa26c.jpg" class="w-full h-48 object-cover mb-4">
+            <h2 class="text-xl mb-2">Фасад здания</h2>
+            <p class="text-sm opacity-80">Принимая во внимание показатели успешности, прототип будущего проекта зависит от моральных ценностей.</p>
+          </div>
+          <div class="w-1/2 px-4 mb-10">
+            <img src="c50a9514b9b64d9288789235d4c29d671ee49f08 (1).jpg" class="w-full h-48 object-cover mb-4">
+            <h2 class="text-xl mb-2">Крыша</h2>
+            <p class="text-sm opacity-80">Банальные, но неопровержимые выводы набирают популярность среди определенных слоев.</p>
+          </div>
+          <div class="w-1/2 px-4 mb-10">
+            <img src="0f3165a4be0b2a1552c51af3f53c3deb08b74171.jpg" class="w-full h-32 object-cover mb-4">
+            <h2 class="text-xl mb-2">Объект № 45. Калининград</h2>
+            <p class="text-sm opacity-80">Стремящиеся вытеснить производство нанотехнологии преданы анафеме.</p>
+          </div>
+          <div class="w-1/2 px-4 mb-10">
+            <img src="27364fe3869068691eaf664d0cae95c74ccf137b.jpg" class="w-full h-32 object-cover mb-4">
+            <h2 class="text-xl mb-2">Объект № 86. Казань</h2>
+            <p class="text-sm opacity-80">Известные личности, превозмогая ситуацию, были обнародованы.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="w-full md:w-1/3 px-4 mb-10">
+        <div class="bg-white h-full flex flex-col">
+          <img src="44efe84f795c92b673687eca3bfc5c59f783c431.jpg" class="w-full grow object-cover">
+          <div class="p-6 text-gray-500 text-xl font-light">Балкон и лоджия</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="flex flex-wrap -mx-4">
+      <div class="w-full md:w-1/3 px-4 mb-10">
+        <img src="364de81e2786a3b5ea4f8b2702b83f1c47053bf5.jpg" class="w-full h-48 object-cover mb-4">
+        <h2 class="text-xl mb-2">Алюминий</h2>
+        <p class="text-sm opacity-80">В рамках спецификации стандартов, элементы могут быть верифицированы.</p>
+      </div>
+
+      <div class="w-full md:w-2/3 px-4 mb-10">
+        <div class="bg-white flex flex-col h-full">
+          <img src="7fe61f9b4065930c74882db64137d7fdcc6d155a.jpg" class="w-full h-64 object-cover">
+          <div class="p-6 text-gray-500 text-xl font-light">Проектирование оконных проемов на сложных фасадах</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+    </main>
+    <footer>
+        <div class=" bg-[#7b879d] py-6 px-10 text-white flex flex-wrap items-center justify-between">
+            <div>
+                <img src="abenland..svg" alt="">
+            </div>
+            <div class="flex space-x-12 text-sm"">
+                <ul class="flex justify-center items-center gap-8">
+                    <li class="text-white text-[16px] "><a href="#">Лицензия</a></li>
+                    <li class="text-white text-[16px] "><a href="#">Пользовательское соглашение</a></li>
+                    <li class="text-white text-[16px] "><a href="#">Партнерам</a></li>
+                </ul>
+            </div>
+            <div class="text-[#FFFFFF] text-[16px]">
+                2021
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
